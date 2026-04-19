@@ -1,0 +1,77 @@
+:root {
+    --bg-gray: #a59f9fc8;
+    --white-color: #ffffff;
+    --bg-blue: #050B20;
+    --bg-blue-light: #FFFFFF21;
+    --bg-blue-card: #172641a3;
+    --bg-black: #000000;
+}
+.bg-blue-light {
+    background-color: var(--bg-blue-light);
+}
+.bg-black {
+    background-color: var(--bg-black);
+}
+.text-gray {
+    color: var(--bg-gray);
+}
+.bg-blue-card {
+    background-color: var(--bg-blue-card);
+}
+.bg-blue {
+    background-color: var(--bg-blue);
+}
+.bg-gray {
+    background-color: var(--bg-gray);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+.img-bg {
+    width: 100%;
+    height: 100vh;
+    background-image: url("1c7374919fa419ec2abcb24a9fc1024787f16aaa.jpg");
+    background-size: cover;
+    
+}
+
+.owl-carousel .owl-nav button.owl-prev,
+.owl-carousel .owl-nav button.owl-next {
+  background: transparent !important;  
+  border: 2px solid #dce1e6 !important; 
+  border-radius: 50% !important;        
+  width: 45px !important;
+  height: 45px !important;
+  color: #f0f1f2 !important;
+}
+.owl-nav .owl-prev {
+  position: absolute;
+  right: 77rem;  
+}
+
+.owl-nav .owl-next {
+  position: absolute;
+  left: 12rem;  
+}
+
+
+
+
+
+
+/* شكل السهم */
+.owl-carousel .owl-nav button span {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+
+/* .owl-carousel .owl-nav button:hover {
+  border-color: #18191a !important;
+  color: #fff !important;
+  background-color: #007bff !important;
+} */
+

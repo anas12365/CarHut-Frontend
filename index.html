@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="OwlCarousel2-2.3.4/dist/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="OwlCarousel2-2.3.4/dist/assets/owl.theme.default.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="img-bg">
+        <div class="me-5 ms-5">
+            <div class=" header d-flex justify-content-between align-items-center py-3 pt-3">
+                <div>
+                    <img src="/imges/logo.png" alt="">
+                </div>
+                <div class="nav text-white d-flex align-items-center gap-5">
+                    <ul class="d-flex list-unstyled">
+
+                        <li class="me-4 dropdown ">
+                            <div class="dropdown">
+                                <a class=" dropdown-toggle text-white text-decoration-none " href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    home
+                                </a>
+
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="me-4 dropdown ">
+                            <div class="dropdown">
+                                <a class=" dropdown-toggle text-white text-decoration-none " href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Listings
+                                </a>
+
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="me-4 dropdown ">
+                            <div class="dropdown">
+                                <a class=" dropdown-toggle text-white text-decoration-none " href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Blog
+                                </a>
+
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="me-4 dropdown ">
+                            <div class="dropdown">
+                                <a class=" dropdown-toggle text-white text-decoration-none " href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Pages
+                                </a>
+
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="me-4"><a href="#" class="text-white text-decoration-none">About</a></li>
+                        <li class="me-4"><a href="#" class="text-white text-decoration-none">Contact</a></li>
+                        <img src="/imges/Icon.png" alt="" class="me-2" width="20px" height="20px">
+                        <li class="me-4"><a href="#" class="text-white text-decoration-none">Sign Up</a></li>
+                        <button class="text-black px-3 py-1 btn rounded-4  bg-white ">Submit Listing</button>
+                    </ul>
+                </div>
+
+
+
+            </div>
+
+        </div>
+        <div>
+            <div class="text-center text-white mt-5 pt-5">
+                <p>Find cars for sale and for rent near you</p>
+                <h1 class="fw-bold mt-4">Find Your Perfect Car</h1>
+                <div class="d-flex justify-content-center align-items-center gap-3 mt-4">
+                    <p>All</p>
+                    <p>New</p>
+                    <p>Used</p>
+                </div>
+                <div class="d-flex justify-content-center align-items-center mt-4 mb-5  position-relative ">
+                    <input type="text" placeholder="Search by Make or Model" class="px-5 py-4 border-0"
+                        style="width: 300px; border-radius: 40px 0px 0px 40px;">
+                    <input type="text" placeholder="Any Models" class="px-5 py-4 border-0" style="width: 200px;">
+                    <input type="text" placeholder="Price Range" class="px-5 py-4 border-0 "
+                        style="width: 400px;border-radius: 0px 40px 40px 0px;">
+                    <button class="text-white position-absolute px-3 py-3 rounded-pill btn btn-primary   "
+                        style="left:66rem ; border-radius: 15px 50px 30px 5px; "><i class="bi bi-search pe-2"></i>Search
+                        Cars</button>
+
+                </div>
+                <p class="mt-5">Or Browse Featured Model</p>
+                <div class="d-flex justify-content-center align-items-center gap-3 mt-4 flex-wrap">
+
+                    <div>
+                        <div class="d-flex justify-content-center align-items-center gap-3  ">
+                            <button class="bg-gray border-0 rounded-4 d-flex px-2  me-2 ms-2 align-items-center">
+                                <img src="/imges/SVG.png" alt="" class=" me-2 ">
+                                <p class="fw-bold mt-3 text-white ">suv</p>
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="d-flex justify-content-center align-items-center gap-3  ">
+                            <button class="bg-gray border-0 rounded-4 d-flex px-2  me-2 ms-2 align-items-center">
+                                <img src="/imges/SVG (1).png" alt="" class=" me-2 ">
+                                <p class="fw-bold mt-3 text-white ">Sedan</p>
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="d-flex justify-content-center align-items-center gap-3  ">
+                            <button class="bg-gray border-0 rounded-4 d-flex px-2  me-2 ms-2 align-items-center">
+                                <img src="/imges/Vector.png" alt="" class=" me-2 ">
+                                <p class="fw-bold mt-3 text-white ">Hatchback</p>
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="d-flex justify-content-center align-items-center gap-3  ">
+                            <button class="bg-gray border-0 rounded-4 d-flex px-2  me-2 ms-2 align-items-center">
+                                <img src="/imges/SVG (2).png" alt="" class=" me-2 ">
+                                <p class="fw-bold mt-3 text-white ">Coupe</p>
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="d-flex justify-content-center align-items-center gap-3  ">
+                            <button class="bg-gray border-0 rounded-4 d-flex px-2 me-2 ms-2 align-items-center">
+                                <img src="/imges/Vector (1).png" alt="" class=" me-2 ">
+                                <p class="fw-bold mt-3 text-white ">Hybrid</p>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section class=" pb-5 " style="background-color: #F9FBFC;">
+        <div class="container pt-5 mb-5">
+
+            <div class="d-flex justify-content-between align-items-center ">
+                <h1 class=" ">Explore Our Premium Brands</h1>
+                <p class=" ">Show All Brands <i class="bi bi-arrow-up-right ms-2"></i></p>
+            </div>
+            <div class="d-flex justify-content-center align-items-center gap-3 mt-5 mb-5">
+                <div class="bg-white border-1 rounded-3 text-center p-3 card" style="width: 180px; height: 220px;">
+                    <img src="/imges/77867001930a7f83335c2e20a7c2b2aa202f7101.jpg" alt="">
+                    <h5 class="mt-3 ">Audi</h5>
+                </div>
+                <div class="bg-white border-1 rounded-3 text-center p-3 card ms-2" style="width: 180px; height: 220px;">
+                    <img src="/imges/bf4f2015de9eeefd5cce4a73d57992f2bc84735e.jpg" alt="">
+                    <h5 class="mt-3 ">BMW</h5>
+                </div>
+                <div class="bg-white border-1 rounded-3 text-center p-3 card ms-2" style="width: 180px; height: 220px;">
+                    <img src="/imges/057dafcdb2ebc38c7a15af8c45656bcf31dd651e.jpg" alt="">
+                    <h5 class="mt-3 ">Ford</h5>
+                </div>
+                <div class="bg-white border-1 rounded-3 text-center p-3 card ms-2" style="width: 180px; height: 220px;">
+                    <img src="/imges/9169ee755e42830825dc7da7172ff0d9f468751c.jpg" alt="">
+                    <h5 class="mt-3 ">Mercedes Benz</h5>
+                </div>
+                <div class="bg-white border-1 rounded-3 text-center p-3 card ms-2 "
+                    style="width: 180px; height: 220px;">
+                    <img src="/imges/91bd4e40aa54a3bec35a6c90c8b6f0c9d7d17dfe.jpg" alt="">
+                    <h5 class="mt-3 ">Peugeot</h5>
+                </div>
+                <div class="bg-white border-1 rounded-3 text-center p-3 card ms-2" style="width: 180px; height: 220px;">
+                    <img src="/imges/05a6e90afa4ddde39f89666584b6d75125072301.jpg" alt="">
+                    <h5 class="mt-3 ">Volkswagen</h5>
+                </div>
+
+
+
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container mt-5 mb-5 pt-5">
+            <div class=" ">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <h1 class=" ">Explore All Vehicles</h1>
+                    <p class=" ">View All <i class="bi bi-arrow-up-right ms-2"></i></p>
+                </div>
+                <div class="d-flex gap-5">
+                    <p class="">In Stock</p>
+                    <p class="">New Cars</p>
+                    <p class="">Used Cars</p>
+
+                </div>
+                <hr>
+                <div>
+
+
+                    <!-- 
+                   <------------------------! owl-carousel two ------------------------->
+
+                    <div class="owl-carousel two">
+
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container (1).png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container.png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container (2).png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container (3).png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container (1).png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container.png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container.png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container (2).png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" m-4  shadow card    " style="width: 19rem;">
+
+                            <img src="/imges/Container (3).png" alt=" " class="   ">
+                            <div class="ps-4 pe-4 mt-2">
+
+                                <h5 class="">Ford Transit – 2021</h5>
+                                <small>4.0 D5 PowerPulse Momentum 5dr Aw.. </small>
+
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center me-2 ms-2">
+                                    <div class="pt-3">
+                                        <img src="/imges/Icon.svg" alt="" class="mb-3 " width="30rem" height="30rem">
+                                        <p>2500 Miles</p>
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (1).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Diesel</small>
+
+                                    </div>
+                                    <div>
+                                        <img src="/imges/Icon (2).svg" alt="" class="mb-3" width="30rem" height="30rem">
+
+                                        <small>Manual</small>
+
+                                    </div>
+
+                                </div>
+                                <hr>
+                                <div class="d-flex justify-content-between align-items-center mb-4 me-2 ms-2">
+                                    <h6>$ 30,000</h6>
+
+                                    <p class="text-primary">view details<i class="bi bi-arrow-up-right ms-2"></i> </p>
+
+                                </div>
+                            </div>
+
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <section class="mb-5">
+        <div class="me-5 ms-5 mt-5 mb-5">
+
+            <div class="card pb-3 border-0 rounded-3 align-items-center">
+                <div class="row g-0">
+                    <div class="col-md-6 ">
+                        <img src="/imges/Background (1).png" alt="">
+
+                    </div>
+                    <div class="col-md-6 pt-5 ps-5 pe-5 pb-5    "
+                        style="background-color: #EEF1FB; border-radius: 0px 10px 10px 0px;">
+                        <div class="card-body h-100">
+                            <h1 class="card-title fw-bold mt-5">Get A Fair Price For Your Car
+                                Sell To Us Today</h1>
+                            <p class="card-text">We are committed to providing our customers with exceptional service,
+                                competitive
+                                pricing, and a wide range of.</p>
+                            <p class="card-text"><img src="/imges/Background.png" alt="" class="me-3">We are the UK’s
+                                largest provider, with more patrols in more places</p>
+                            <p class="card-text"><img src="/imges/Background.png" alt="" class="me-3">You get 24/7
+                                roadside
+                                assistance</p>
+                            <p class="card-text"><img src="/imges/Background.png" alt="" class="me-3">We fix 4 out of 5
+                                cars
+                                at the roadside</p>
+                            <button class="btn btn-primary px-4 py-3 rounded-4 mt-3 pb-5">Get Started <i
+                                    class="bi bi-arrow-up-right ms-2 "></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+
+            <div class="d-flex justify-content-center gap-5  align-items-center mt-5 mb-5">
+                <div class="text-center me-5">
+                    <h2 class="fw-bold">836M</h2>
+                    <small>CARS FOR SALE</small>
+                </div>
+                <div class="text-center me-5 ms-5">
+                    <h2 class="fw-bold">738M</h2>
+                    <small>DEALER REVIEWS</small>
+                </div>
+                <div class="text-center me-5 ms-5">
+                    <h2 class="fw-bold">100M</h2>
+                    <small>VISITORS PER DAY</small>
+                </div>
+                <div class="text-center ms-5">
+                    <h2 class="fw-bold">238M</h2>
+                    <small>VERIFIED DEALERS</small>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr class="mb-5 mt-3">
+    <section>
+        <div class="container mt-5 mb-5 pt-5">
+            <h2>Why Choose Us?</h2>
+
+            <div class="d-flex justify-content-center gap-3  align-items-center mt-5 mb-5">
+                <div class=" ">
+                    <img src="/imges/f1.svg fill.png" alt="" class="mb-3">
+                    <h5 class="my-3">Special Financing Offers</h5>
+                    <p>Our stress-free finance department that can
+                        find financial solutions to save you money.</p>
+                </div>
+                <div class=" ">
+                    <img src="/imges/f2.svg fill.png" alt="" class="mb-3">
+                    <h5 class="my-3">Trusted Car Dealership</h5>
+                    <p>Our stress-free finance department that can
+                        find financial solutions to save you money.</p>
+                </div>
+                <div class=" ">
+                    <img src="/imges/f3.svg fill.png" alt="" class="mb-3">
+                    <h5 class="my-3">Transparent Pricing</h5>
+                    <p>Our stress-free finance department that can
+                        find financial solutions to save you money.</p>
+                </div>
+                <div class=" ">
+                    <img src="/imges/f4.svg.png" alt="" class="mb-3">
+                    <h5 class="my-3">Expert Car Service</h5>
+                    <p class="">Our stress-free finance department that can
+                        find financial solutions to save you money.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container mt-5 mb-5 pt-5">
+            <div class="d-flex justify-content-between">
+                <h2>Shop BoxCar Your Way</h2>
+                <p>View More <i class="bi bi-arrow-up-right ms-2 "></i></p>
+            </div>
+            <div class="mt-4 ">
+                <div class="d-flex  align-items-center  gap-4">
+                    <p class="fw-bold">Shop By Make</p>
+                    <p class="fw-bold">Used Cars For Sale</p>
+                    <p class="fw-bold">Browse By Type</p>
+                    <p class="fw-bold">Browse By Brand</p>
+                </div>
+                <hr class="mt-0">
+                <div class="d-flex justify-content-between flex-wrap  align-items-center  gap-4">
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4  list-unstyled">Ford CarsAudi</li>
+                            <li class="mt-4  list-unstyled">Honda Cars</li>
+                            <li class="mt-4  list-unstyled">Hyundai Cars</li>
+                            <li class="mt-4  list-unstyled">Infiniti Cars</li>
+                            <li class="mt-4  list-unstyled">Jaguar Cars</li>
+                            <li class="mt-4  list-unstyled">Jeep CarsDodge</li>
+
+                        </ul>
+
+                    </div>
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4  list-unstyled">Chrysler Cars</li>
+                            <li class="mt-4  list-unstyled">Citroen Cars</li>
+                            <li class="mt-4  list-unstyled">Cupra Cars</li>
+                            <li class="mt-4  list-unstyled">Dacia Cars</li>
+                            <li class="mt-4  list-unstyled">DS Cars</li>
+                            <li class="mt-4  list-unstyled">Fiat Cars</li>
+                        </ul>
+
+                    </div>
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4  list-unstyled">Land Rover Cars</li>
+                            <li class="mt-4  list-unstyled">Lexus Cars</li>
+                            <li class="mt-4  list-unstyled">Mercedes-Benz Cars</li>
+                            <li class="mt-4  list-unstyled">Mazda Cars</li>
+                            <li class="mt-4  list-unstyled">MG Cars</li>
+                            <li class="mt-4  list-unstyled">Kia Cars</li>
+                        </ul>
+
+                    </div>
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4  list-unstyled">Abarth Cars</li>
+                            <li class="mt-4  list-unstyled">Romeo Cars</li>
+                            <li class="mt-4  list-unstyled">Audi Cars</li>
+                            <li class="mt-4  list-unstyled">Bentley Cars</li>
+                            <li class="mt-4 list-unstyled">BMW Cars</li>
+                            <li class="mt-4  list-unstyled">Chevrolet Cars</li>
+                        </ul>
+
+                    </div>
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4 list-unstyled">Mini Cars</li>
+                            <li class="mt-4  list-unstyled">Mitsubishi Cars</li>
+                            <li class="mt-4  list-unstyled">Nissan Cars</li>
+                            <li class="mt-4  list-unstyled">Peugeot Cars</li>
+                            <li class="mt-4  list-unstyled">Porsche Cars</li>
+                            <li class="mt-4  list-unstyled">Renault Cars</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-blue">
+        <div class="container pt-5 pb-5 pt-5 text-white">
+            <div class=" ">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <h1 class=" ">Explore All Vehicles</h1>
+                    <p class=" ">View All <i class="bi bi-arrow-up-right ms-2"></i></p>
+                </div>
+                <div class="d-flex gap-5">
+                    <p class="">In Stock</p>
+                    <p class="">New Cars</p>
+                    <p class="">Used Cars</p>
+
+                </div>
+                <hr>
+                <div>
+
+                    <!-- 
+                    <---------- owl-carousel one ----------->
+
+                    <div class="owl-carousel one">
+                        <div class=" mb-3 text-white card bg-blue-card m-4 align-items-center  " style="width: 31rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-6 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="" height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h4>Audi A5 – 2023</h4>
+                                        <p>2.0 D5 PowerPulse Momentum 5dr AWD…</p>
+                                        <div class="d-flex justify-content-start">
+                                            <img src="imges/Icon.svg" alt="" class=" " width="30rem" height="30rem">
+                                            <small class="d-flex">500 Miles</small>
+                                        </div>
+                                        <div class=""></div>
+                                        <div class=""></div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 31rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 31rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-md-5">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Card title</h5>
+                                        <p class="card-text">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit longer.
+                                        </p>
+                                        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins
+                                                ago</small></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 27rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 27rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit
+                                            longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 27rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit
+                                            longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 27rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit
+                                            longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 27rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit
+                                            longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 27rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit
+                                            longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 27rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit
+                                            longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class=" mb-3 text-white card bg-blue-card m-4  " style="width: 27rem; ">
+                            <div class="row g-0">
+                                <div class="col-md-5 card bg-blue-card h-100">
+                                    <img src="/imges/Container (1).png" class=" " alt="..." height="300rem">
+                                </div>
+                                <div class="col-5">
+                                    <div class=" ms-3 mt-2">
+                                        <h5 class="">Card title</h5>
+                                        <p class="">This is a wider card with supporting text below as a
+                                            natural lead-in to additional content. This content is a little bit
+                                            longer.
+                                        </p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <section class="bg-gray ">
+        <div class="owl-carousel three text-center container mb-5 mt-5 pt-5 pb-5 container ">
+            <div>
+                <div class=" justify-content-between mb-4 d-flex  align-items-center">
+                    <h4>What our customers say</h4>
+                    <p>Rated 4.7 / 5 based on 28,370 reviews Showing our 4 & 5 star reviews</p>
+                </div>
+                <div class="d-flex  align-items-center  gap-5 me-4  mb-5">
+                    <div class=" col-md-4 me-5"><img src="imges/test1.jpg.png" alt="">
+                    </div>
+                    <div class="col-md-8 ms-5 me-4 ">
+                        <div class="d-flex text-warning  align-items-center mb-3 gap-1 ">
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <p class="fw-bold py-1 px-2 rounded-pill bg-warning text-white mt-3">5.0</p>
+                        </div>
+                        <div class="justify-content-start text-start">
+                            <h6>Ali TUFAN</h6>
+                            <p>Designer</p>
+                            <p>I'd suggest Macklin Motors Nissan Glasgow South to a friend
+                                <br> because I had great service from my salesman Patrick and all of
+                                the team.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+            </div>
+            <div>
+                <div class=" justify-content-between mb-4 d-flex  align-items-center">
+                    <h4>What our customers say</h4>
+                    <p>Rated 4.7 / 5 based on 28,370 reviews Showing our 4 & 5 star reviews</p>
+                </div>
+                <div class="d-flex  align-items-center  gap-5 me-4  mb-5">
+                    <div class=" col-md-4 me-5"><img src="imges/test1.jpg.png" alt="">
+                    </div>
+                    <div class="col-md-8 ms-5 me-4 ">
+                        <div class="d-flex text-warning  align-items-center mb-3 gap-1 ">
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <p class="fw-bold py-1 px-2 rounded-pill bg-warning text-white mt-3">5.0</p>
+                        </div>
+                        <div class="justify-content-start text-start">
+                            <h6>Ali TUFAN</h6>
+                            <p>Designer</p>
+                            <p>I'd suggest Macklin Motors Nissan Glasgow South to a friend
+                                <br> because I had great service from my salesman Patrick and all of
+                                the team.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+            </div>
+            <div>
+                <div class=" justify-content-between mb-4 d-flex  align-items-center">
+                    <h4>What our customers say</h4>
+                    <p>Rated 4.7 / 5 based on 28,370 reviews Showing our 4 & 5 star reviews</p>
+                </div>
+                <div class="d-flex  align-items-center  gap-5 me-4  mb-5">
+                    <div class=" col-md-4 me-5"><img src="imges/test1.jpg.png" alt="">
+                    </div>
+                    <div class="col-md-8 ms-5 me-4 ">
+                        <div class="d-flex text-warning  align-items-center mb-3 gap-1 ">
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <p class="fw-bold py-1 px-2 rounded-pill bg-warning text-white mt-3">5.0</p>
+                        </div>
+                        <div class="justify-content-start text-start">
+                            <h6>Ali TUFAN</h6>
+                            <p>Designer</p>
+                            <p>I'd suggest Macklin Motors Nissan Glasgow South to a friend
+                                <br> because I had great service from my salesman Patrick and all of
+                                the team.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+            </div>
+            <div>
+                <div class=" justify-content-between mb-4 d-flex  align-items-center">
+                    <h4>What our customers say</h4>
+                    <p>Rated 4.7 / 5 based on 28,370 reviews Showing our 4 & 5 star reviews</p>
+                </div>
+                <div class="d-flex  align-items-center  gap-5 me-4  mb-5">
+                    <div class=" col-md-4 me-5"><img src="imges/test1.jpg.png" alt="">
+                    </div>
+                    <div class="col-md-8 ms-5 me-4 ">
+                        <div class="d-flex text-warning  align-items-center mb-3 gap-1 ">
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <p class="fw-bold py-1 px-2 rounded-pill bg-warning text-white mt-3">5.0</p>
+                        </div>
+                        <div class="justify-content-start text-start">
+                            <h6>Ali TUFAN</h6>
+                            <p>Designer</p>
+                            <p>I'd suggest Macklin Motors Nissan Glasgow South to a friend
+                                <br> because I had great service from my salesman Patrick and all of
+                                the team.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+            </div>
+            <div>
+                <div class=" justify-content-between mb-4 d-flex  align-items-center">
+                    <h4>What our customers say</h4>
+                    <p>Rated 4.7 / 5 based on 28,370 reviews Showing our 4 & 5 star reviews</p>
+                </div>
+                <div class="d-flex  align-items-center  gap-5 me-4  mb-5">
+                    <div class=" col-md-4 me-5"><img src="imges/test1.jpg.png" alt="">
+                    </div>
+                    <div class="col-md-8 ms-5 me-4 ">
+                        <div class="d-flex text-warning  align-items-center mb-3 gap-1 ">
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <p class="fw-bold py-1 px-2 rounded-pill bg-warning text-white mt-3">5.0</p>
+                        </div>
+                        <div class="justify-content-start text-start">
+                            <h6>Ali TUFAN</h6>
+                            <p>Designer</p>
+                            <p>I'd suggest Macklin Motors Nissan Glasgow South to a friend
+                                <br> because I had great service from my salesman Patrick and all of
+                                the team.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+            </div>
+            <div>
+                <div class=" justify-content-between mb-4 d-flex  align-items-center">
+                    <h4>What our customers say</h4>
+                    <p>Rated 4.7 / 5 based on 28,370 reviews Showing our 4 & 5 star reviews</p>
+                </div>
+                <div class="d-flex  align-items-center  gap-5 me-4  mb-5">
+                    <div class=" col-md-4 me-5"><img src="imges/test1.jpg.png" alt="">
+                    </div>
+                    <div class="col-md-8 ms-5 me-4 ">
+                        <div class="d-flex text-warning  align-items-center mb-3 gap-1 ">
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <i class="bi bi-star-fill "></i>
+                            <p class="fw-bold py-1 px-2 rounded-pill bg-warning text-white mt-3">5.0</p>
+                        </div>
+                        <div class="justify-content-start text-start">
+                            <h6>Ali TUFAN</h6>
+                            <p>Designer</p>
+                            <p>I'd suggest Macklin Motors Nissan Glasgow South to a friend
+                                <br> because I had great service from my salesman Patrick and all of
+                                the team.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <section class=" ">
+
+        <div class="container pt-5 pb-5 pt-5 ">
+            <div class=" ">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <h1 class=" ">Latest Blog Posts</h1>
+                    <p class=" ">View All <i class="bi bi-arrow-up-right ms-2"></i></p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card border-0">
+                        <img src="/imges/Container...png" class="card-img-top" alt="...">
+                        <div class="mt-3 me-1 d-flex">
+                            <p>admin</p> <i class="bi bi-dot text-gray me-2 ms-2"></i>
+                            <p>November 22, 2023</p>
+                        </div>
+                        <h5>2024 BMW ALPINA XB7 with exclusive details,
+                            extraordinary</h5>
+                    </div>
+                </div>
+                <div class="col-md-4 ">
+                    <div class="card border-0">
+                        <img src="/imges/Container (5).png" class="card-img-top" alt="...">
+                        <div class="mt-3 me-1 d-flex">
+                            <p>admin</p> <i class="bi bi-dot text-gray me-2 ms-2"></i>
+                            <p>November 22, 2023</p>
+                        </div>
+                        <h5>BMW X6 M50i is designed to exceed your
+                            sportiest.</h5>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0">
+                        <img src="/imges/Container (6).png" class="card-img-top" alt="...">
+                        <div class="mt-3 me-1 d-flex">
+                            <p>admin</p> <i class="bi bi-dot text-gray me-2 ms-2"></i>
+                            <p>November 22, 2023</p>
+                        </div>
+                        <h5>BMW X5 Gold 2024 Sport Review: Light on
+                            Sport</h5>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+    </section>
+    <section>
+        <div class=" container mt-5 mb-5 pt-5 pb-5 d-flex ">
+            <div class="col-md-6 me-4">
+                <div class="pt-5 ps-5 pe-5 pb-5    " style="background-color: #E9F2FF; border-radius: 10px  10px;">
+                    <div class="card-body h-100">
+                        <h3 class=" fw-bold mt-5">Are You Looking
+                            <br class=""> For a Car ?
+                        </h3>
+                        <p>We are committed to providing our customers with
+                            <br> exceptional service.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center me-3 ">
+                            <button class="btn btn-primary px-4 py-4 rounded-4 mt-3 p-4">Get Started <i
+                                    class="bi bi-arrow-up-right ms-2 "></i></button>
+                            <img src="/imges/electric-car.svg.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="pt-5 ps-5 pe-5 pb-5    " style="background-color: #FFE9F3; border-radius: 10px  10px;">
+                    <div class="card-body h-100">
+                        <h3 class=" fw-bold mt-5">Are You Looking
+                            <br class=""> For a Car ?
+                        </h3>
+                        <p>We are committed to providing our customers with
+                            <br> exceptional service.
+                        </p>
+                        <div class="d-flex justify-content-between align-items-center me-3">
+                            <button class="btn btn-black bg-black px-4 py-4 rounded-4 mt-3 text-white p-4">Get Started
+                                <i class="bi bi-arrow-up-right ms-2 text-white "></i></button>
+                            <img src="/imges/electric-car2.svg.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+    </section>
+    <section class="bg-blue">
+        <div class="container pt-5 pb-5 pt-5 ">
+            <div class="d-flex justify-content-between">
+                <div class="text-white ps-5 pt-5 pb-5">
+                    <h3>Join CarHut</h3>
+                    <p>Receive pricing updates, shopping tips & more!</p>
+                </div>
+                <div class="d-flex justify-content-center align-items-center mt-4 mb-5  position-relative ">
+                    <input type="text" placeholder="Search by Make or Model" class="px-5 py-4 border-0 text-white bg-blue-light"
+                        style="width: 33rem; border-radius: 40px  40px;">
+
+
+                    <button class="text-white position-absolute px-4 p-3 py-3 rounded-pill btn btn-primary   "
+                        style="left:26rem ; border-radius: 15px 50px 30px 5px; ">sign up</button>
+
+                </div>
+                
+
+            </div>
+            <hr class="mt-0 text-white">
+            <div class="d-flex justify-content-between flex-wrap   text-white  gap-4">
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4  list-unstyled">Ford CarsAudi</li>
+                            <li class="mt-4  list-unstyled">Honda Cars</li>
+                            <li class="mt-4  list-unstyled">Hyundai Cars</li>
+                            <li class="mt-4  list-unstyled">Infiniti Cars</li>
+                            <li class="mt-4  list-unstyled">Jaguar Cars</li>
+                            <li class="mt-4  list-unstyled">Jeep CarsDodge</li>
+                            <li class="mt-4  list-unstyled">Ford CarsAudi</li>
+                            <li class="mt-4  list-unstyled">Honda Cars</li>
+                            <li class="mt-4  list-unstyled">Hyundai Cars</li>
+                            <li class="mt-4  list-unstyled">Infiniti Cars</li>
+                            <li class="mt-4  list-unstyled">Jaguar Cars</li>
+                            <li class="mt-4  list-unstyled">Jeep CarsDodge</li>
+
+                        </ul>
+
+                    </div>
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4  list-unstyled">Chrysler Cars</li>
+                            <li class="mt-4  list-unstyled">Citroen Cars</li>
+                            <li class="mt-4  list-unstyled">Cupra Cars</li>
+                            <li class="mt-4  list-unstyled">Dacia Cars</li>
+                            <li class="mt-4  list-unstyled">DS Cars</li>
+                            <li class="mt-4  list-unstyled">Fiat Cars</li>
+                            <li class="mt-4  list-unstyled">Chrysler Cars</li>
+                            <li class="mt-4  list-unstyled">Citroen Cars</li>
+                            <li class="mt-4  list-unstyled">Cupra Cars</li>
+                            <li class="mt-4  list-unstyled">Dacia Cars</li>
+                            <li class="mt-4  list-unstyled">DS Cars</li>
+                            <li class="mt-4  list-unstyled">Fiat Cars</li>
+                        </ul>
+
+                    </div>
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4  list-unstyled">Land Rover Cars</li>
+                            <li class="mt-4  list-unstyled">Lexus Cars</li>
+                            <li class="mt-4  list-unstyled">Mercedes-Benz Cars</li>
+                            <li class="mt-4  list-unstyled">Mazda Cars</li>
+                            <li class="mt-4  list-unstyled">MG Cars</li>
+                            <li class="mt-4  list-unstyled">Kia Cars</li>
+                        </ul>
+
+                    </div>
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4  list-unstyled">Abarth Cars</li>
+                            <li class="mt-4  list-unstyled">Romeo Cars</li>
+                            <li class="mt-4  list-unstyled">Audi Cars</li>
+                            <li class="mt-4  list-unstyled">Bentley Cars</li>
+                            <li class="mt-4 list-unstyled">BMW Cars</li>
+                            <li class="mt-4  list-unstyled">Chevrolet Cars</li>
+                        </ul>
+
+                    </div>
+                    <div class=" ">
+                        <ul>
+                            <li class="mt-4 list-unstyled">Mini Cars</li>
+                            <li class="mt-4  list-unstyled">Mitsubishi Cars</li>
+                            <li class="mt-4  list-unstyled">Nissan Cars</li>
+                            <li class="mt-4  list-unstyled">Peugeot Cars</li>
+                            <li class="mt-4  list-unstyled">Porsche Cars</li>
+                            <li class="mt-4  list-unstyled">Renault Cars</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+        </div>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="OwlCarousel2-2.3.4/dist/owl.carousel.min.js"></script>
+    <script>
+
+        $('.owl-carousel.one').owlCarousel({
+            loop: true,
+            margin: 10,
+            nav: true,
+            responsive: {
+                0: {
+                    items: 1
+                },
+                600: {
+                    items: 2
+                },
+                1000: {
+                    items: 2.5
+                }
+            }
+        });
+
+        $('.owl-carousel.two').owlCarousel({
+            loop: true,
+            margin: 30,
+            nav: true,
+            responsive: {
+                0: {
+                    items: 2
+                },
+                600: {
+                    items: 3
+                },
+                1000: {
+                    items: 4
+                }
+            }
+        });
+
+        $('.owl-carousel.three').owlCarousel({
+            loop: true,
+            margin: 30,
+            nav: true,
+            responsive: {
+                0: {
+                    items: 2
+                },
+                600: {
+                    items: 3
+                },
+                1000: {
+                    items: 1
+                }
+            }
+        });
+
+    </script>
+</body>
+
+</html>
